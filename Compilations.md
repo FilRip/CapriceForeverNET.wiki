@@ -17,6 +17,7 @@ src/CapriceForever.Desktop/       Application de bureau Avalonia (Windows, Linux
     Audio/OpenALAudioOutput.cs    Son via OpenAL Soft (comme l'original)
     Input/KeyboardMapper.cs       Clavier PC -> matrice clavier du CPC (par position)
     Mobile/MobileWindow.cs        Android, iOS : les fenêtres deviennent des onglets de la vue principale
+    AppTheme.cs                   Thème de l'interface : ses 4 couleurs, les fichiers du dossier Themes
 src/CapriceForever.Android/       Version Android (même code que le bureau, compilé avec MOBILE)
 src/CapriceForever.iOS/           Version iOS, iPhone et iPad (même code, compilé avec MOBILE, en code natif)
 tests/CapriceForever.BootTest/    Test de démarrage, de saisie clavier et ZEXDOC/ZEXALL
