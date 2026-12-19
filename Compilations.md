@@ -64,3 +64,9 @@ Versions : celle de l'application (propriétés de `CapriceForever.exe`, `<Versi
 `src/CapriceForever.Desktop/CapriceForever.Desktop.csproj`) et celle du moteur (propriétés de
 `CapriceForever.Core.dll`, `<Version>` de `src/CapriceForever.Core/CapriceForever.Core.csproj`), indépendantes, toutes
 deux en 1.0 ; *Aide > À propos* affiche les deux.
+
+Les ROMs standard sont **intégrées** à l'application, comme dans l'original (ressources `ROMCPC464_FR`,
+`ROMCPC6128_SP`, `ROMAMSDOS`… copiées de `CapriceForEveryone\Resources\Amstrad ROMs`) : « Default OS »,
+« Default BASIC », « Default AMSDOS » et « Default Silicon Disc 1.3 » ne demandent aucun fichier.
+Le dossier `Roms` sert aux ROMs d'extension (Utopia, Protext, ParaDOS…) ; il est cherché à côté de
+l'application puis dans ses dossiers parents, sinon : *Fichier > Préférences...* (Dossier des ROMs).
