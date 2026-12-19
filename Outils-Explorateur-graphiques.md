@@ -16,3 +16,24 @@ négatif ; on voit son adresse et son numéro, et sous la souris l'adresse et la
 gauche » en fait la première tuile, « Voir en mémoire » ouvre ses octets dans le débogueur. « Surveiller »
 redessine à chaque image (sinon « Rafraîchir »). « Enregistrer l'image » (PNG) et « Copier l'image » donnent les
 tuiles sans le quadrillage, un pixel du CPC par point (8 points par octet en largeur, lignes doublées).
+
+Onglet « Carte » (le Mapper de l'original) : pour voir la carte d'un niveau faite de tuiles. Première tuile (tuile
+n° 0) et dernière tuile (ou le nombre de tuiles), début des données de la carte, taille en cases, sens de
+remplissage (de droite à gauche, de bas en haut) et indexation : octets linéaires (un octet par case), compression
+RL0 (un 0 suivi d'un nombre donne autant de cases de la tuile 0), mots big endian (deux octets par case, poids fort
+d'abord), compression et linéaire (un octet de compte : bit 7 à 1, les compte & 127 octets suivants sont des tuiles ;
+sinon l'octet suivant est répété compte fois). Les numéros sont pris modulo le nombre de tuiles. Les boutons
+« = tuile choisie » reprennent l'adresse de la tuile sélectionnée dans l'onglet Tuiles. « Aperçu de la carte » montre
+la carte dans la grille : la barre de défilement, la molette, −1 / +1 et le pas déplacent alors le début de la carte ;
+un clic sur une case donne la tuile et l'adresse de sa donnée (« Voir en mémoire » montre cette donnée), un
+double-clic ouvre l'éditeur sur la tuile de la case. « Enregistrer l'image » et « Copier l'image » donnent alors la
+carte entière. Dans l'onglet Tuiles, le numéro d'une tuile est compté depuis la première tuile de la carte.
+
+Éditeur de tuile (double-clic sur une tuile, ou « Modifier la tuile... ») : les pixels de la tuile en grand, dans
+le mode de l'explorateur. Outils : pipette (prend le stylo d'un pixel), crayon (on peut glisser), remplissage (les
+pixels du même stylo qui se touchent). Bouton gauche : couleur de gauche, bouton droit : couleur de droite ; un clic
+gauche ou droit sur un stylo de la palette (16, 4 ou 2 selon le mode) le choisit. Avec « Modifier la palette », un
+clic sur un stylo ouvre les 27 couleurs du CPC et change la couleur dans la machine, comme INK. Ajouts par rapport à
+l'original : Défaire (Ctrl+Z), quadrillage au choix, aperçu à la taille réelle, pixel et octet sous la souris, zoom
+de départ qui remplit la fenêtre. « Copier l'image » met la tuile dans le presse-papiers. Appliquer (Entrée) écrit
+la tuile dans la mémoire choisie, Annuler (Échap) la laisse telle quelle.
