@@ -10,3 +10,26 @@ Disquettes IPF (SPS/CAPS) et RAW (CT Raw de KryoFlux) : converties en DSK étend
 décodeur de l'original (portage de `TIPFContainer`/`TRAWContainer`, sans la DLL CAPS) : secteurs faibles, GAP3
 particuliers et erreurs de CRC conservés. L'image d'origine n'est jamais réécrite (enregistrement en `.dsk`).
 `tests/tools/mkipf.py` et `mkraw.py` fabriquent des images de test à partir d'un DSK.
+
+Bruits du lecteur de disquette (case *Son > Activer le son du lecteur de disquette*, cochée par défaut et gardée ;
+décochée, le lecteur se tait sans perdre le volume choisi dans Mixage), sur toutes les machines qui en ont un (6128, 664, 464 avec DDI-1 / FD-1, CPC+) :
+le moteur (`SOUND_FDC_MOTOR_6128.wav`, 200 ms = un tour de disquette à 300 tr/min) tourne en boucle tant que le
+moteur est allumé (port &FA7E), avec une montée pendant les 300 ms du démarrage et une descente à l'arrêt ; la tête
+(`SOUND_FDC_HEAD_6128.wav`, 12 ms) claque à chaque changement de piste du FDC, à l'échantillon près : « brrrt » des
+déplacements sur plusieurs pistes, « tac... tac... » d'une lecture piste après piste. Rien n'est entendu en vitesse
+maximale (turbo, turbo automatique du lecteur), qui coupe tout le son.
+
+Création d'une disquette (*Disquettes > Création d'une disquette...*) : l'emplacement du fichier, puis le format
+(deux questions à la suite), d'après la table des formats de l'original (`Common/disk_format.h`) : DATA (178 Ko,
+secteurs &C1 à &C9) ou SYSTEM (« Vendor », 169 Ko, secteurs &41 à &49, 2 pistes gardées pour CP/M), 40 pistes,
+1 face, 9 secteurs de 512 octets entrelacés, remplis de &E5 (catalogue vide). Dans la même question : case
+« Insérer » (cochée) et boutons Lecteur A / Lecteur B (le premier lecteur vide est proposé) pour mettre la nouvelle
+disquette tout de suite dans le lecteur choisi (celle qui y était est d'abord enregistrée si le CPC l'a modifiée).
+
+Inverser les disquettes (*Disquettes > Inverser les disquettes (A ↔ B)*) : la disquette de A passe dans B et celle
+de B dans A ; un lecteur vide passe vide de l'autre côté. Les modifications non enregistrées, le nom, le chemin et la
+protection en écriture suivent la disquette (elle reste « modifiée », l'enregistrement sera toujours proposé).
+
+Voyant du lecteur de disquette : dans la barre d'état, l'icône du lecteur avec sa lettre (A ou B) tant que le CPC lit
+la disquette (lettre en rouge quand il écrit), gardée 120 ms après chaque accès pour qu'un accès court se voie ;
+une info-bulle précise lecture ou écriture.
