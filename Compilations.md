@@ -9,6 +9,7 @@ src/CapriceForever.Core/          Moteur (bibliothèque .NET 8, aucune dépendan
     Imaging/PngWriter.cs          Captures d'écran PNG
     Localization/Lang.cs          Langues de l'interface (fichiers languages/*.ini)
     Net/NetLink.cs                Jeu à deux en réseau : la liaison TCP, l'échange des touches image par image
+    Host/CpcMachine.Rewind.cs     Retour arrière : l'état de chaque image, en différences avec la précédente
     Languages/                    fr.ini, en.ini, de.ini, es.ini : tous les textes de l'application
 src/CapriceForever.Desktop/       Application de bureau Avalonia (Windows, Linux, macOS)
     Views/MainWindow              Fenêtre principale, menus, clavier
