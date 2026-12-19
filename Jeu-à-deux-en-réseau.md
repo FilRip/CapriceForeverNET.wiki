@@ -5,7 +5,7 @@ des sessions SNR 2), et les deux machines repartent de cet état (l'hôte aussi,
 soient identiques). Ensuite chacun joue avec son clavier, ses manettes, le clavier comme joystick ou le joystick
 tactile : à chaque image, les touches des deux joueurs vont aux deux CPC.
 
-J'ai utilisé un système qui s'apparrente à ce que j'ai fait pour mon jeu Open Fire Department (disponible dans un autre de mes dépôts)
+J'ai utilisé un système qui s'apparrente à ce que j'ai fait pour mon jeu Open Fire Department (disponible dans un autre de mes dépôts : https://www.github.com/filrip/FireDepartment)
 
 Rien d'autre n'est envoyé : l'émulation est déterministe (comme le montrent les sessions SNR), les deux machines
 font exactement la même chose, « hasard » des jeux compris (registre R, compteurs, moment des touches). Les touches
