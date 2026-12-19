@@ -59,3 +59,8 @@ Si les dossiers `Options` et `Patches` sont retrouvés, il suffira d'ajuster `de
 ```
 dotnet run -c Release --project src/CapriceForever.Desktop
 ```
+
+Versions : celle de l'application (propriétés de `CapriceForever.exe`, `<Version>` de
+`src/CapriceForever.Desktop/CapriceForever.Desktop.csproj`) et celle du moteur (propriétés de
+`CapriceForever.Core.dll`, `<Version>` de `src/CapriceForever.Core/CapriceForever.Core.csproj`), indépendantes, toutes
+deux en 1.0 ; *Aide > À propos* affiche les deux.
