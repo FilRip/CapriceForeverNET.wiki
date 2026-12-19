@@ -1,0 +1,17 @@
+Disquette (*Outils > Disquette*) : le contenu des disquettes, secteur par secteur. Boutons Lecteur A: et Lecteur B:,
+informations sur la disquette (fichier, DSK standard ou étendu, pistes et faces, format Data / Système / IBM ou non
+standard avec le nombre et la taille des secteurs, pistes irrégulières, protection, modifiée ou non), liste des pistes
+(avec la face et le nombre de secteurs), liste des secteurs de la piste dans leur ordre sur la piste (ID, position,
+taille), ID C H R N, ST1 et ST2 du secteur (CRC, données effacées, secteurs faibles), puis ses octets en lignes de 16
+avec leur texte. Comme pour la mémoire du débogueur, un double-clic sur un octet ou sur son texte passe en saisie
+(hexadécimal ou texte, Tab change de colonne, flèches, Page précédente/suivante, Entrée ou Échap termine) : la
+disquette devient modifiée comme si le CPC l'avait écrite (à enregistrer avec le menu du lecteur), et la
+modification est gardée dans une session SNR 2. La fenêtre est rafraîchie 4 fois par seconde : les écritures du CPC
+s'y voient tout de suite.
+Bouton Rechercher (en haut à droite, ou Ctrl+F) : texte ou octets en hexadécimal (`C3 00 BE`, `C300BE`, `&C3,&00`,
+`??` pour n'importe quel octet), en texte sans tenir compte des majuscules sauf si « Respecter la casse » est coché
+(le bit 7 est ignoré, comme dans l'affichage : les noms du catalogue sont trouvés même avec leurs attributs).
+Suivant / Précédent (Entrée, Maj+Entrée, F3, Maj+F3) parcourent toute la disquette dans l'ordre logique des données
+(piste par piste, face 0 puis 1, secteurs par ID croissant), ce qui trouve aussi un texte à cheval sur deux secteurs
+qui se suivent dans un fichier ; la recherche repart du début (ou de la fin) quand elle arrive au bout. Le résultat
+est sélectionné et surligné dans les octets.
