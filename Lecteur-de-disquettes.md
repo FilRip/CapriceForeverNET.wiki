@@ -33,3 +33,10 @@ protection en écriture suivent la disquette (elle reste « modifiée », l'enre
 Voyant du lecteur de disquette : dans la barre d'état, l'icône du lecteur avec sa lettre (A ou B) tant que le CPC lit
 la disquette (lettre en rouge quand il écrit), gardée 120 ms après chaque accès pour qu'un accès court se voie ;
 une info-bulle précise lecture ou écriture.
+
+## Insérer, cataloguer et lancer
+
+**Disquettes > Lecteur A** (ou **Lecteur B**) **> Insérer, cataloguer et lancer...** insère la disquette choisie puis
+affiche ses fichiers (nom, extension, taille ; le programme de démarrage est présélectionné). Un double-clic sur un
+fichier tape `|A` (ou `|B`, ùA / ùB sur un clavier français) puis `RUN"FICHIER` au clavier du CPC, sans
+redémarrage : le CPC doit être au BASIC. Si la disquette utilise d'autres utilisateurs que 0, `|USER,n` est tapé aussi.
