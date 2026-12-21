@@ -12,6 +12,22 @@ blocs montrent la RAM elle-même (désassemblage, mémoire, écriture d'octets e
 pause : la liste revient à « 0 - 64 » dès que le Z80 tourne (continuer, pas à pas...), puisqu'il ne peut pas
 exécuter de code dans les autres blocs. Pas de PC ni de points d'arrêt dans les autres blocs.
 
+La même liste propose aussi les ROMs, pour les déboguer : « ROM basse » et chaque ROM haute présente, nommée d'après
+son en-tête (« ROM 0 : BASIC », « ROM 7 : CPM ROM »...). Ces vues sont en lecture seule ; un point d'arrêt posé dans
+une ROM lui est attaché : il n'arrête le Z80 que si cette ROM est connectée à ce moment-là (un point d'arrêt en &0038
+de la ROM basse ne s'arrête pas quand la RAM est visible à cette adresse).
+- Clic droit sur une ligne du désassemblage : pose ou enlève un point d'arrêt (comme F9).
+- Double-clic sur un point d'arrêt de la liste des points d'arrêt : le désassemblage va à son adresse (avec
+  quelques lignes au-dessus), dans la ROM concernée si elle n'est pas connectée ; pour un point d'arrêt en lecture
+  ou en écriture, la mémoire va aussi à l'adresse. Seule la vue change : ni le PC ni les registres ne bougent, et
+  *Suivre le PC* se décoche.
+- Recocher *Suivre le PC* ramène tout de suite le désassemblage à l'endroit où le Z80 est arrêté.
+- Pas sortant (Maj+F8, bouton *Pas sortant*) : exécute jusqu'au retour de la procédure en cours. Le Z80 avance
+  instruction par instruction et s'arrête juste après un retour effectué (RET, RET cc pris, RETI, RETN) avec la pile
+  au niveau ou au-dessus de celle du moment où l'on a appuyé : les retours des sous-procédures et des interruptions
+  sont ignorés, et ce que la procédure a empilé (PUSH) ne gêne pas. L'exécution se fait par paquets : la fenêtre
+  reste utilisable, F5 l'interrompt, et un point d'arrêt rencontré en chemin l'arrête aussi.
+
 Assembleur en ligne : machine en pause, double-clic sur une ligne du désassemblage, la saisie s'ouvre à droite
 de la ligne (qui reste visible). Entrée écrit l'instruction à l'adresse de la ligne (quelle que soit sa taille)
 et passe à la ligne suivante ; Entrée sur une saisie vide ou Échap pour sortir ; flèches haut/bas pour changer
