@@ -22,9 +22,10 @@ maximale (turbo, turbo automatique du lecteur), qui coupe tout le son.
 Création d'une disquette (*Disquettes > Création d'une disquette...*) : l'emplacement du fichier, puis le format
 (deux questions à la suite), d'après la table des formats de l'original (`Common/disk_format.h`) : DATA (178 Ko,
 secteurs &C1 à &C9) ou SYSTEM (« Vendor », 169 Ko, secteurs &41 à &49, 2 pistes gardées pour CP/M), 40 pistes,
-1 face, 9 secteurs de 512 octets entrelacés, remplis de &E5 (catalogue vide). Dans la même question : case
-« Insérer » (cochée) et boutons Lecteur A / Lecteur B (le premier lecteur vide est proposé) pour mettre la nouvelle
-disquette tout de suite dans le lecteur choisi (celle qui y était est d'abord enregistrée si le CPC l'a modifiée).
+1 face, 9 secteurs de 512 octets entrelacés, remplis de &E5 (catalogue vide) ; ou ROMDOS D10 (796 Ko, 80 pistes,
+2 faces, 10 secteurs &11 à &1A de 512 octets, blocs de 2 Ko, 128 entrées de catalogue : le format « D10 » de ROMDOS,
+lu aussi par ParaDOS, qu'il faut mettre à la place d'AMSDOS pour le lire sur le CPC, par exemple la ROM intégrée
+« Default ParaDOS 1.2 » dans l'emplacement 7). Dans la même question : case
 
 Inverser les disquettes (*Disquettes > Inverser les disquettes (A ↔ B)*) : la disquette de A passe dans B et celle
 de B dans A ; un lecteur vide passe vide de l'autre côté. Les modifications non enregistrées, le nom, le chemin et la
