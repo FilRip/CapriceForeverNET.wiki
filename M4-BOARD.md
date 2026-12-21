@@ -2,8 +2,9 @@
 SD et la carte réseau du PC à utiliser (clés `.ini` `M4Board`, `M4Directory` et `M4Interface`). Absente des sources
 de Caprice Forever ; faite d'après le source de la ROM et la documentation de Duke (`m4info.txt`, dépôt
 `M4Duke/m4rom` pour les numéros des commandes).
-- **La ROM** se met dans la liste des ROMs hautes, en général en 6 : « Intégrée ▾ > M4 Board 2.0.6 » (« Default M4
-  Board »), ou un fichier `M4ROM` (« M4 BOARD »). Sans
+- **La ROM** : cocher la case met la ROM intégrée (« Default M4 Board », *Intégrée ▾ > M4 Board 2.0.6*) en 6 dans
+  la liste des ROMs hautes, à la place de celle qui y est, sauf si une ROM M4 (intégrée ou fichier `M4...`) y est
+  déjà ; la décocher l'enlève de la liste. Un fichier `M4ROM` (« M4 BOARD ») peut aussi servir. Sans
   elle, un message le signale ; à l'inverse, la ROM sans la case cochée fait redémarrer le CPC en boucle (comme sans
   la carte). Au démarrage : « M4 Board v2.0.6 » sous la version du BASIC. *M4* s'affiche dans la barre d'état.
 - **Fonctionnement** : la ROM envoie chaque commande sur le port &FE00 (octets) et la lance par une écriture sur
