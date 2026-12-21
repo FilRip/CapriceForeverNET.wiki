@@ -33,6 +33,9 @@ protection en écriture suivent la disquette (elle reste « modifiée », l'enre
 
 Insérer un répertoire (*Disquettes > Lecteur A (ou B) > Insérer un répertoire...*) : un dossier du PC est choisi,
 ses fichiers sont copiés sur une disquette temporaire au format DATA, mise dans le lecteur (sans lancer de RUN).
+S'ils dépassent 178 Ko (ou 64 entrées) mais tiennent sur une ROMDOS D10 (796 Ko, 128 entrées), une question propose
+de créer plutôt une disquette ROMDOS D10 (lue avec la ROM ParaDOS ou ROMDOS à la place d'AMSDOS) ; *Annuler* ne fait
+rien. Au-delà de 796 Ko, un message le dit et rien n'est fait.
 Si l'autre lecteur a déjà une disquette temporaire au même nom, celle-ci reçoit le suffixe `-2`. Sur Android et iOS,
 le dossier est lu par le sélecteur de dossiers du système.
 
