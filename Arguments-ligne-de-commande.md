@@ -14,8 +14,9 @@ est tapé. Avec un en-tête AMSDOS (binaire, BASIC), il est chargé à ses adres
 comme un fichier ASCII (programme BASIC enregistré avec `,A`). Pour un dossier, tous ses fichiers (pas ses
 sous-dossiers) vont sur la disquette (noms AMSDOS tirés de leurs noms, un chiffre au bout en cas de doublon), lancée
 comme une disquette ordinaire (le programme trouvé par le démarrage automatique de l'original, sinon CAT) ; s'ils
-dépassent 178 Ko ou 64 entrées (une disquette DATA), rien n'est fait (un message le dit). Il faut une machine avec
-lecteur de disquette.
+dépassent 178 Ko ou 64 entrées (une disquette DATA), la disquette est une ROMDOS D10 (796 Ko, 128 entrées), sans
+question (il faut alors la ROM ParaDOS ou ROMDOS à la place d'AMSDOS pour la lire) ; au-delà, rien n'est fait (un
+message le dit). Il faut une machine avec lecteur de disquette.
 
 Les paramètres du Caprice Forever d'origine sont aussi reconnus (majuscules ou minuscules indifférentes ; une
 valeur avec des espaces se met entre guillemets, `""` dans les guillemets donnant un `"`) :
