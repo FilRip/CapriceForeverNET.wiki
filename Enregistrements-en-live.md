@@ -17,3 +17,11 @@ son son. Les lignes du CPC sont doublées (768 x 544, la forme de l'écran du mo
 l'émulateur avec l'amplification choisie, même coupé. Pause et points d'arrêt du débogueur : rien n'est enregistré
 pendant ce temps. Un bouton ■ VIDÉO dans la barre d'état (avec la durée) arrête l'enregistrement ; fermer
 l'application termine aussi la vidéo.
+
+Enregistrement en YM (*Son > Enregistrer le son dans un fichier YM*) : les registres du PSG (AY-3-8912) relevés à
+chaque image (50 Hz), dans un fichier YM5 non compressé, entrelacé, horloge 1 MHz, terminé par `End!` ; lisible par
+les lecteurs de musique YM (et compressible ensuite avec LHA si l'on veut). Le registre 13 (forme d'enveloppe) vaut
+&FF dans une image où le CPC ne l'a pas écrit (pour ne pas relancer l'enveloppe) ; le bit d'enveloppe des volumes
+(registres 8 à 10) est reconstitué. Pendant l'enregistrement, un bouton « REC YM mm:ss » dans la barre d'état
+l'arrête ; il continue après un changement de machine, et le fichier est terminé à l'arrêt ou en quittant.
+Essai : la musique de Gunfright comparée à un YM de référence, voies et volumes identiques sur 5 418 images.
