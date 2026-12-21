@@ -1,3 +1,4 @@
+# WAV
 Enregistrement du son (*Son > Enregistrer le son dans un fichier WAV*) : tout ce que l'émulateur envoie à la carte
 son (PSG, DMA du CPC+, bips, Techni-Musique, PlayCity, Digiblaster), en WAV 16 bits stéréo, avec l'amplification
 choisie. La fréquence se choisit avant : celle d'origine du son de l'émulateur (62 500 Hz) ou 44 100 Hz (qualité CD,
@@ -5,6 +6,7 @@ conversion par interpolation sinc à 32 points qui coupe proprement les aigus au
 carte son ; pas pendant la vitesse maximale (turbo). Pendant l'enregistrement, un bouton ■ REC dans la barre d'état
 (avec la durée) l'arrête à tout moment ; fermer l'application termine aussi le fichier proprement.
 
+# Vidéo
 Enregistrement vidéo (*Fichier > Enregistrer une vidéo...*), image et son, sous Windows, Linux et macOS :
 - `.avi` : intégré, rien à installer. Images en Motion JPEG (qualité 90) et son PCM 16 bits stéréo à 48 000 Hz, dans
   un AVI OpenDML (AVI 2.0, sans limite de taille : segments de 1 Go avec leurs index), lu par VLC, les lecteurs de
@@ -18,6 +20,7 @@ l'émulateur avec l'amplification choisie, même coupé. Pause et points d'arrê
 pendant ce temps. Un bouton ■ VIDÉO dans la barre d'état (avec la durée) arrête l'enregistrement ; fermer
 l'application termine aussi la vidéo.
 
+# YM
 Enregistrement en YM (*Son > Enregistrer le son dans un fichier YM*) : les registres du PSG (AY-3-8912) relevés à
 chaque image (50 Hz), dans un fichier YM5 non compressé, entrelacé, horloge 1 MHz, terminé par `End!` ; lisible par
 les lecteurs de musique YM (et compressible ensuite avec LHA si l'on veut). Le registre 13 (forme d'enveloppe) vaut
