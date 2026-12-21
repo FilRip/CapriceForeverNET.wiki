@@ -13,3 +13,5 @@ orange le catalogue, bleu les pistes réservées ; un clic sur un secteur choisi
 - Supprimer : comme ERA (les entrées du catalogue reçoivent &E5).
 Un fichier du même nom est remplacé après confirmation. La disquette devient modifiée (à enregistrer), refusé si elle
 est protégée. Les écritures sont gardées dans une session SNR 2. Rafraîchie deux fois par seconde.
+Glisser des fichiers du PC sur la fenêtre les importe, comme le bouton Importer (le nom AMSDOS est demandé pour
+chacun).
