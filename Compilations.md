@@ -72,5 +72,7 @@ Les ROMs standard sont **intégrées** à l'application, comme dans l'original (
 `ROMCPC6128_SP`, `ROMAMSDOS`… copiées de `CapriceForEveryone\Resources\Amstrad ROMs`) : « Default OS »,
 « Default BASIC », « Default AMSDOS » et « Default Silicon Disc 1.3 » ne demandent aucun fichier. Deux ROMs
 d'extension sont aussi intégrées (ressources `ROMM4` et `ROMPARADOS12`, proposées par *Intégrée ▾* des ROMs hautes) :
-« Default M4 Board » (ROM de la carte M4, v2.0.6) et « Default ParaDOS 1.2 ».
+« Default M4 Board » (ROM de la carte M4, v2.0.6) et « Default ParaDOS 1.2 ». Cocher *Silicon Disc 256 Ko* dans
+les réglages met sa ROM intégrée dans le premier emplacement libre (1 à 15, sauf 7) si elle n'y est pas ; le décocher
+l'enlève (comme pour Speech dk'tronics).
 Le dossier `Roms` sert aux autres ROMs d'extension (Utopia, Protext…) ; il est cherché à côté de
