@@ -30,6 +30,15 @@ Inverser les disquettes (*Disquettes > Inverser les disquettes (A ↔ B)*) : la 
 de B dans A ; un lecteur vide passe vide de l'autre côté. Les modifications non enregistrées, le nom, le chemin et la
 protection en écriture suivent la disquette (elle reste « modifiée », l'enregistrement sera toujours proposé).
 
+Insérer un répertoire (*Disquettes > Lecteur A (ou B) > Insérer un répertoire...*) : un dossier du PC est choisi,
+ses fichiers sont copiés sur une disquette temporaire au format DATA, mise dans le lecteur (sans lancer de RUN).
+Si l'autre lecteur a déjà une disquette temporaire au même nom, celle-ci reçoit le suffixe `-2`. Sur Android et iOS,
+le dossier est lu par le sélecteur de dossiers du système.
+
+Insérer des disquettes (*Disquettes > Insérer des disquettes...*, en bas du menu) : plusieurs fichiers choisis d'un
+coup, triés par nom ; le premier va dans le lecteur A, le second dans le lecteur B. Un message liste ceux qui n'ont
+pas été insérés (au-delà de deux).
+
 Voyant du lecteur de disquette : dans la barre d'état, l'icône du lecteur avec sa lettre (A ou B) tant que le CPC lit
 la disquette (lettre en rouge quand il écrit), gardée 120 ms après chaque accès pour qu'un accès court se voie ;
 une info-bulle précise lecture ou écriture.
