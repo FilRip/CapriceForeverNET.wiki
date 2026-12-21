@@ -4,7 +4,8 @@
   large (portrait), à sa droite sinon (paysage : le pavé et les flèches passent sous le bloc principal). Une touche
   reste appuyée tant que le doigt est dessus (le CPC la répète). SHIFT et CTRL se verrouillent d'un appui (allumés,
   les inscriptions suivent) jusqu'au relâchement de la touche suivante ; un second appui les relâche. Caché par
-  défaut sur PC, affiché par défaut sur Android et iOS.
+  défaut sur PC, affiché par défaut sur Android et iOS. Au-dessus des touches, centré, un bouton « A ↔ B » inverse
+  les disquettes (comme *Disquettes > Inverser les disquettes*).
 - *Entrées > Afficher le joystick tactile* : par-dessus l'écran, en semi-transparence, le manche (8 directions) en
   bas à gauche et les boutons de tir 1 et 2 en bas à droite. Chaque doigt est suivi à part (diriger et tirer en même
   temps). C'est le joystick 1, avec les manettes et le clavier comme joystick. Seuls le manche et les boutons prennent
