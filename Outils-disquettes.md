@@ -8,6 +8,9 @@ avec leur texte. Comme pour la mémoire du débogueur, un double-clic sur un oct
 disquette devient modifiée comme si le CPC l'avait écrite (à enregistrer avec le menu du lecteur), et la
 modification est gardée dans une session SNR 2. La fenêtre est rafraîchie 4 fois par seconde : les écritures du CPC
 s'y voient tout de suite.
+Case *Ordre physique* (décochée par défaut) : cochée, les secteurs sont listés dans leur ordre sur la piste ;
+décochée, triés par ID. Des boutons `<` et `>` de part et d'autre des listes passent à la piste ou au secteur
+d'avant ou d'après ; ceux des secteurs passent d'une piste à l'autre et sautent les pistes non formatées.
 Bouton Rechercher (en haut à droite, ou Ctrl+F) : texte ou octets en hexadécimal (`C3 00 BE`, `C300BE`, `&C3,&00`,
 `??` pour n'importe quel octet), en texte sans tenir compte des majuscules sauf si « Respecter la casse » est coché
 (le bit 7 est ignoré, comme dans l'affichage : les noms du catalogue sont trouvés même avec leurs attributs).
