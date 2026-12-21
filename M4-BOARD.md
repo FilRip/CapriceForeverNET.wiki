@@ -42,5 +42,4 @@ de Caprice Forever ; faite d'après le source de la ROM et la documentation de D
   dans la « flash » de la carte (`m4/cartridge.cpr` sur la carte SD, gardée d'une session à l'autre) ; `|CTR` la
   démarre, comme *Médias > Insérer une cartouche* (la machine devient un CPC+ si besoin et redémarre dessus ; la vraie
   carte plante sur un CPC qui n'est pas un Plus).
-- **Pas encore fait** : `|SNA` sur un instantané compressé, les images DSK de cartouches converties (GX4000),
-  `|ROMUP` / `|ROMSET` (ROMs de la carte), le réseau UDP.
+- **Pas encore fait** : `|SNA` sur un instantané compressé, `|ROMUP` / `|ROMSET` (ROMs de la carte), le réseau UDP.
