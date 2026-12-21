@@ -1,0 +1,39 @@
+**Carte M4** (Duke) : *Réglages de la machine > Périphériques > Carte M4*, avec en dessous le dossier de sa carte
+SD et la carte réseau du PC à utiliser (clés `.ini` `M4Board`, `M4Directory` et `M4Interface`). Absente des sources
+de Caprice Forever ; faite d'après le source de la ROM et la documentation de Duke (`m4info.txt`, dépôt
+`M4Duke/m4rom` pour les numéros des commandes).
+- **La ROM** n'est pas fournie : mettez `M4ROM` (« M4 BOARD ») dans la liste des ROMs hautes, en général en 6. Sans
+  elle, un message le signale ; à l'inverse, la ROM sans la case cochée fait redémarrer le CPC en boucle (comme sans
+  la carte). Au démarrage : « M4 Board v2.0.6 » sous la version du BASIC. *M4* s'affiche dans la barre d'état.
+- **Fonctionnement** : la ROM envoie chaque commande sur le port &FE00 (octets) et la lance par une écriture sur
+  &FC00 ; la carte répond dans sa propre ROM, qu'elle peut écrire : réponse en &E800, configuration en &F400
+  (gardée jusqu'à la remise sous tension : remise à zéro par *Réinitialiser*), table des sockets en &FE00.
+- **Carte SD** : un dossier du PC (`M4 SD` dans le dossier des réglages par défaut). Au démarrage, la carte SD est
+  le lecteur courant : `CAT`, `LOAD`, `RUN`, `SAVE`, `|DIR` (avec filtre : `|DIR,"*.BAS"`), `|LS` (noms longs),
+  `|CD` (`|CD,".."`, `|CD,"/"`), `|MKDIR`, `|ERA` (jokers), `|REN`, `|COPYF`, `|LONGNAME`, `|TIME` (heure du PC),
+  `|VERSION`. Un `AUTOEXEC.BAS` à la racine est lancé au démarrage, comme sur la vraie carte.
+  - Les noms sont trouvés sans tenir compte de la casse ; un nom long est aussi trouvé par son nom 8.3, celui que
+    montre `CAT` (`LONGFI~1.TXT`).
+  - Comme AMSDOS : un nom sans extension est cherché tel quel, puis en `.BAS` et `.BIN` ; un fichier enregistré sans
+    extension reçoit `.BAS` ou `.BIN` selon son type. Les fichiers gardent leur en-tête AMSDOS.
+  - Le CPC ne peut pas sortir du dossier de la carte.
+- **Disquettes** : `|DISC` revient à AMSDOS (puis `|A`, `|B`), `|SD` retourne sur la carte SD, `|TAPE` sur la
+  cassette. `|FCP,"A:JEU.BIN","C:JEU.BIN"` copie entre les lecteurs (`A:`, `B:`, `C:` la carte SD, `T:` la cassette).
+- **Images DSK** : une image `.dsk` de la carte s'ouvre comme un dossier : `|CD,"JEU.DSK"` (`CAT` montre
+  « Drive C:/JEU.DSK »), `|CD,".."` pour en sortir. On y lit et écrit les fichiers (`LOAD`, `RUN`, `SAVE`, `|ERA`,
+  `|REN`), et les commandes de secteurs du BIOS (&84 et &85) lisent et écrivent ceux de l'image ; l'image est
+  réécrite sur le PC à chaque modification. `|DSKX,"JEU.DSK","/DOSSIER"` extrait ses fichiers dans un dossier de la
+  carte. Formats AMSDOS (Data, Système) seulement : pas de ROMDOS ni de PARADOS 80, pas de formatage de piste.
+- **Réseau** : celui du PC, par la carte réseau choisie dans les réglages (*Celle du système* par défaut), sans
+  émulation du Wi-Fi. `|NETSTAT` (IP, masque, passerelle, DNS et MAC de la carte), `|HTTPGET,"adresse"` (télécharge
+  dans le dossier courant de la carte SD ; l'émulation attend la fin, 30 secondes au plus), et pour les programmes :
+  sockets TCP en client et en serveur (connexion, envoi, réception, attente d'un client), résolution des noms,
+  téléchargement en mémoire. Les connexions et réceptions se font en arrière-plan ; leur état est remis dans la
+  table des sockets à chaque image. TCP seulement, comme la vraie carte ; `|NETSET`, `|WIFI` et `|UPGRADE` ne font
+  rien. Essayé avec les exemples de Duke (dépôt `M4Duke/M4examples`) : `telnet.bin` et `tcpserv.bin`.
+- **Cartouches** (CPC+) : `|CTRUP,"JEU.CPR"` copie une cartouche de la carte SD (`.CPR` ou binaire, 512 Ko au plus)
+  dans la « flash » de la carte (`m4/cartridge.cpr` sur la carte SD, gardée d'une session à l'autre) ; `|CTR` la
+  démarre, comme *Médias > Insérer une cartouche* (la machine devient un CPC+ si besoin et redémarre dessus ; la vraie
+  carte plante sur un CPC qui n'est pas un Plus).
+- **Pas encore fait** : `|SNA` sur un instantané compressé, les images DSK de cartouches converties (GX4000),
+  `|ROMUP` / `|ROMSET` (ROMs de la carte), le réseau UDP.
