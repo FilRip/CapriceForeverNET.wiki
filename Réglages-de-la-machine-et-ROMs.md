@@ -14,6 +14,7 @@ Périphériques (*Machine > Réglages de la machine*, F4, et profils `.ini`) :
   plus bas.
 - **USIfAC II** (ikonsgr) : carte d'extension avec une clé USB et l'émulation de disquettes. Voir *USIfAC II* plus
   bas.
+- **Net4CPC** (salafek) : carte Ethernet (WIZnet W5100S). Voir *Net4CPC* plus bas.
 - **Techni-Musique** (synthétiseur vocal TMPI, MEA 8000) : la voix est mélangée au son du CPC, échantillon par
   échantillon. Test : disquette de démonstration, `RUN"DEMO"` (horloge parlante toutes les 10 secondes).
 - **PlayCity** : deux puces AY supplémentaires (ports &F8xx/&F9xx), en stéréo, plus son CTC.
