@@ -1,0 +1,30 @@
+**USIfAC II** (Universal Serial Interface for Amstrad CPC II, de John Konstantopoulos « ikonsgr ») : *Réglages de la
+machine > Périphériques > USIfAC II*, avec en dessous le dossier de sa clé USB.
+- **La carte** : elle n'a pas d'EPROM. Son microcontrôleur (un PIC 18F47Q10) répond lui-même aux lectures de sa ROM
+  et sert, selon les adresses lues, d'autres morceaux de code (aide, jeux, terminal…) ; il parle au Z80 par les
+  ports &FBD0 à &FBDF. L'émulateur reproduit ce que fait le programme du PIC (son source en Great Cow BASIC, firmware
+  7g), avec ses tables (ressource `USIFAC2PIC`), et le module USB CH376 relié à son port série.
+- **La ROM** : cocher la case met la ROM intégrée (« Default USIfAC II », *Intégrée ▾ > USIfAC II (7g)*) en 5 dans
+  la liste des ROMs hautes, à la place de celle qui y est, sauf si une ROM USIfAC y est déjà ; la décocher l'enlève.
+  Au démarrage : « USB Device Connected at 1Mbps » et « USIfAC II Enhanced (7g) ». La fin de la ROM (&FC00-&FFFD)
+  est l'EEPROM du PIC (`|WROM`, `|LROM`), gardée avec ses réglages dans le dossier caché `.usifac` de la clé.
+- **Clé USB** : un dossier du PC (`USIfAC USB` dans le dossier des réglages par défaut), activée dès le démarrage
+  (comme `OUT &FBD1,92` sur la vraie carte). Les noms sont vus en 8.3 et en majuscules (un nom plus long devient
+  « LONGNA~1.DSK »). En mode direct, `CAT`, `LOAD`, `RUN`, `SAVE` vont sur la clé ; `|CAT`, `|CD,"DOSSIER"` (`|CD`
+  seul remonte, `|CDR` va à la racine), `|MD`, `|DEL`, `|DELD`, `|TYPE`, `|SIZE`, `|UCOPY`, `|MAN` aussi. `|DIS` revient
+  aux disquettes. Sur un 464 (BASIC 1.0) : `a$="JEUX":|CD,@a$`.
+- **Images DSK** : `|MG,"JEU.DSK"` (et `|MG2` à `|MG4`) choisit une image de la clé, `|FDC` active l'émulation du
+  contrôleur de disquettes : l'image prend la place de la disquette du lecteur A (`CAT`, `RUN"`, `SAVE` : ce qui est
+  écrit retourne dans le fichier de l'image). `|FDC` à nouveau (ou `|DIS`, *Réinitialiser*) remet la disquette
+  d'avant. `|SMG` montre les 4 emplacements, `OUT &FBD1,70` à `73` en choisit un.
+- **ParaDOS** : `|DOS,2` puis `|464` : le CPC redémarre avec le ParaDOS de la carte et l'image en lecteur A (images
+  ROMDOS D10 de 800 Ko par exemple) ; `|DOS,1` revient à AMSDOS. Les RSX de la carte reviennent au prochain
+  *Réinitialiser*. Il faut une machine avec lecteur de disquette.
+- **Instantanés** : `|SNA,"JEU.SNA"` (6128 : aussi les instantanés de 128 Ko). Comme sur la vraie carte, le code
+  final est placé en &FFA6 : un instantané pris avec la ROM haute allumée (dans le BASIC par exemple) demande une
+  autre adresse : `|SNA,"JEU.SNA",&9000`.
+- **Gestionnaire de fichiers** de l'auteur (`file_manager.zip`, copié à la racine de la clé) : `RUN"FM`, répondre
+  `N` à « Old board? » (la carte émulée a le firmware 7g).
+- **Le reste** : `|HELP`, `|STAT`, les jeux intégrés `|GALA`, `|PACMAN`, `|KGOR`. Pas émulés : la liaison série avec
+  un PC (`|EN`, `|2PC`, `|2CPC`, `|TER`…), les modules Wi-Fi et Bluetooth, et `|464` sur un 464 sans lecteur de
+  disquette.
