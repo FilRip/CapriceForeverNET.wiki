@@ -12,6 +12,8 @@ Périphériques (*Machine > Réglages de la machine*, F4, et profils `.ini`) :
   BASIC revient. Sa commande BASIC fonctionne (elle prend la ROM 1, où, sans ROM, répond le BASIC du CPC).
 - **Carte M4** (Duke, www.spinpoint.org) : carte d'extension avec une carte micro SD et le Wi-Fi. Voir *Carte M4*
   plus bas.
+- **USIfAC II** (ikonsgr) : carte d'extension avec une clé USB et l'émulation de disquettes. Voir *USIfAC II* plus
+  bas.
 - **Techni-Musique** (synthétiseur vocal TMPI, MEA 8000) : la voix est mélangée au son du CPC, échantillon par
   échantillon. Test : disquette de démonstration, `RUN"DEMO"` (horloge parlante toutes les 10 secondes).
 - **PlayCity** : deux puces AY supplémentaires (ports &F8xx/&F9xx), en stéréo, plus son CTC.
