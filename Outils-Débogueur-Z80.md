@@ -7,7 +7,7 @@ conservés lors d'un changement de machine. Dans le désassemblage, les flèches
 page, Page précédente/suivante affichent la page d'avant/d'après.
 Liste « Mémoire : » en haut à droite : les blocs de 64 Ko de la RAM (« 0 - 64 » sur un 464, « 0 - 64 » et
 « 64 - 128 » sur un 6128, plus avec une extension de RAM). « 0 - 64 » est la mémoire vue par le Z80 ; les autres
-blocs montrent la RAM elle-même (désassemblage, mémoire, écriture d'octets et assembleur), au choix seulement en
+blocs montrent la RAM elle-même (désassemblage et assembleur), au choix seulement en
 pause : la liste revient à « 0 - 64 » dès que le Z80 tourne (continuer, pas à pas...), puisqu'il ne peut pas
 exécuter de code dans les autres blocs. Pas de PC ni de points d'arrêt dans les autres blocs.
 
@@ -21,6 +21,9 @@ de la ROM basse ne s'arrête pas quand la RAM est visible à cette adresse).
   ou en écriture, la mémoire va aussi à l'adresse. Seule la vue change : ni le PC ni les registres ne bougent, et
   *Suivre le PC* se décoche.
 - Recocher *Suivre le PC* ramène tout de suite le désassemblage à l'endroit où le Z80 est arrêté.
+- Clic droit sur un registre : la fenêtre *Mémoire* (ouverte s'il le faut) montre la mémoire à l'adresse qu'il
+  contient (I : I × 256). Un double-clic sur un point d'arrêt en lecture ou en écriture y montre aussi son adresse,
+  quand elle est ouverte.
 - Annotations : Entrée sur une ligne du désassemblage ouvre une zone de saisie sur la ligne. « nom: » en première
   ligne en fait le label de l'adresse (« sousFonction1: »), « nom = &8000 » nomme une autre adresse (une variable :
   les vies du joueur...), le reste est un commentaire, affiché au-dessus de l'instruction (Maj+Entrée : nouvelle
@@ -59,7 +62,7 @@ de la ROM basse ne s'arrête pas quand la RAM est visible à cette adresse).
     fait un LDIR (nombre d'octets, source, destination) ;
   - un JR ou un DJNZ vers l'arrière est signalé comme une boucle ; HALT et IM 2 sont expliqués.
 - Sous les registres : ceux qui pointent sur une adresse connue (label, `SCREEN`, variable du système, place de
-  l'écran). Sous la mémoire : ce que contient l'octet pointé par la souris (ou l'adresse choisie).
+  l'écran).
 - Pas sortant (Maj+F8, bouton *Pas sortant*) : exécute jusqu'au retour de la procédure en cours. Le Z80 avance
   instruction par instruction et s'arrête juste après un retour effectué (RET, RET cc pris, RETI, RETN) avec la pile
   au niveau ou au-dessus de celle du moment où l'on a appuyé : les retours des sous-procédures et des interruptions
