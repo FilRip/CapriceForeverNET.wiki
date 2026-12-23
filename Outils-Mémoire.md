@@ -10,3 +10,10 @@ Entrée/Échap : terminer), molette et flèches pour défiler. Sous les octets :
 la souris (label, entrée du firmware, variable du système, place de l'écran). Elle s'ouvre aussi par un clic droit
 sur un registre du débogueur Z80 et par « Voir en mémoire » des autres fenêtres (Action Replay, explorateur
 graphique).
+
+*Rechercher* : un texte, ou des octets en hexadécimal (`C3 00 BB`, `??` pour n'importe quel octet), dans la mémoire
+affichée et, avec *Inclure les ROM*, dans la ROM basse et les ROM supérieures présentes (la vue passe dans la ROM
+où c'est trouvé). *Expression régulière* : la syntaxe .NET, en texte (`Ready|Bye`, `[A-Z]{4,}`) comme en hexadécimal
+autour des octets (`3E (01|02) C9`, `CD .. BB`). *Respecter la casse* (texte), *Ignorer le bit 7* (les textes des
+ROM finissent par leur dernier caractère + &80). *Suivant* / *Précédent* (Entrée / Maj+Entrée) repartent des
+derniers octets trouvés et font le tour de la mémoire ; les octets trouvés sont colorés en vert.
