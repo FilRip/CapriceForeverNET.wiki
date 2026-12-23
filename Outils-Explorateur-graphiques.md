@@ -29,7 +29,7 @@ La barre de défilement, la molette, Page préc./suiv., les boutons −1 / +1 (u
 d'octets au choix, par exemple 80 pour une ligne de l'écran) et le champ d'adresse (hexadécimal ou décimal)
 déplacent la première tuile. Un clic (ou les flèches) choisit une tuile, dessinée en
 négatif ; on voit son adresse et son numéro, et sous la souris l'adresse et la valeur de l'octet. « Tuile en haut à
-gauche » en fait la première tuile, « Voir en mémoire » ouvre ses octets dans le débogueur. « Surveiller »
+gauche » en fait la première tuile, « Voir en mémoire » ouvre ses octets dans la fenêtre *Mémoire*. « Surveiller »
 redessine à chaque image (sinon « Rafraîchir »). « Enregistrer l'image » (PNG) et « Copier l'image » donnent les
 tuiles sans le quadrillage, un pixel du CPC par point (8 points par octet en largeur, lignes doublées).
 
