@@ -11,6 +11,7 @@ src/CapriceForever.Core/          Moteur (bibliothèque .NET 8, aucune dépendan
     Net/NetLink.cs                Jeu à deux en réseau : la liaison TCP, l'échange des touches image par image
     Host/CpcMachine.Rewind.cs     Retour arrière : l'état de chaque image, en différences avec la précédente
     Languages/                    fr.ini, en.ini, de.ini, es.ini : tous les textes de l'application
+    Symbols/                      firmware.txt, system_variables.txt : les symboles de l'assistant du débogueur
 src/CapriceForever.Desktop/       Application de bureau Avalonia (Windows, Linux, macOS)
     Views/MainWindow              Fenêtre principale, menus, clavier
     Views/CpcScreen.cs            Affichage de l'écran du CPC
