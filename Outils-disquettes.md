@@ -3,7 +3,7 @@ informations sur la disquette (fichier, DSK standard ou étendu, pistes et faces
 standard avec le nombre et la taille des secteurs, pistes irrégulières, protection, modifiée ou non), liste des pistes
 (avec la face et le nombre de secteurs), liste des secteurs de la piste dans leur ordre sur la piste (ID, position,
 taille), ID C H R N, ST1 et ST2 du secteur (CRC, données effacées, secteurs faibles), puis ses octets en lignes de 16
-avec leur texte. Comme pour la mémoire du débogueur, un double-clic sur un octet ou sur son texte passe en saisie
+avec leur texte. Comme dans la fenêtre Mémoire, un double-clic sur un octet ou sur son texte passe en saisie
 (hexadécimal ou texte, Tab change de colonne, flèches, Page précédente/suivante, Entrée ou Échap termine) : la
 disquette devient modifiée comme si le CPC l'avait écrite (à enregistrer avec le menu du lecteur), et la
 modification est gardée dans une session SNR 2. La fenêtre est rafraîchie 4 fois par seconde : les écritures du CPC
