@@ -2,7 +2,7 @@ Welcome to the CapriceForeverNET wiki!
 
 # Caprice Forever .NET
 
-Portage en C# (.NET 8, .NET 11) de **Caprice Forever**, l'émulateur Amstrad CPC 464/664/6128 et CPC+ de Frédéric Coste.
+Portage en C# (.NET 10, .NET 11) de **Caprice Forever**, l'émulateur Amstrad CPC 464/664/6128 et CPC+ de Frédéric Coste.
 Avec quelques ajouts. Le code d'origine est sous licence GPL v3, ce portage aussi (voir `LICENSE`).
 Notez ausi que j'a obté pour Caprice Forever car il s'agit, pour moi, du meilleur de tous. C'est plus un hommage. Sans vouloir être méchant avec les autres, il en existe de très bon, c'est une simple appréciation personnelle.
 Et très utile Comme JavaCPC Desktop, très fun.
