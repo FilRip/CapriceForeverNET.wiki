@@ -78,3 +78,8 @@ ROMs hautes) : « Default M4 Board » (ROM de la carte M4, v2.0.6), « Default P
 les réglages met sa ROM intégrée dans le premier emplacement libre (1 à 15, sauf 7) si elle n'y est pas ; le décocher
 l'enlève (comme pour Speech dk'tronics).
 Le dossier `Roms` sert aux autres ROMs d'extension (Utopia, Protext…) ; il est cherché à côté de
+
+## Compiler et tester
+
+Prérequis : SDK .NET 10 (ou plus récent). Le programme démarre avec le runtime .NET 10, ou à défaut avec un
+runtime plus récent (.NET 11...) : `RollForward` vaut `Major` dans `CapriceForever.Desktop.csproj`.
