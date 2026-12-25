@@ -2,7 +2,7 @@
 
 ```
 CapriceForever.sln
-src/CapriceForever.Core/          Moteur (bibliothèque .NET 8, aucune dépendance)
+src/CapriceForever.Core/          Moteur (bibliothèque .NET 10, aucune dépendance)
     Generated/                    Code C traduit automatiquement (ne pas modifier à la main)
     Runtime/                      Fonctions de support (mémoire, maths, champs de bits)
     Host/CpcMachine.cs            Pilotage du moteur (portage des parties moteur de TEmulator.cpp)
