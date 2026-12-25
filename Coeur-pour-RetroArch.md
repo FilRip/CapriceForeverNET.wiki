@@ -13,7 +13,7 @@ dotnet publish src/CapriceForever.Libretro -c Release -r linux-x64    # capricef
 NativeAOT compile pour le système où il tourne (pas de version Windows depuis Linux, ni l'inverse). Sous Windows il
 lui faut l'éditeur de liens de Visual Studio : charge de travail « Développement Desktop en C++ » (Visual Studio
 2022 ou ses Build Tools) ; sous Linux, clang et zlib. Le fichier se trouve dans
-`bin/Release/net8.0/<rid>/publish/` ; seul `capriceforever_libretro.dll` (ou `.so`) est à copier dans le dossier
+`bin/Release/net10.0/<rid>/publish/` ; seul `capriceforever_libretro.dll` (ou `.so`) est à copier dans le dossier
 `cores` de RetroArch (les fichiers `.pdb`/`.dbg` sont les symboles de débogage, `libSystem.IO.Ports.Native` n'est
 pas utilisé par le core).
 
@@ -24,7 +24,7 @@ universel Apple Silicon et Intel (`.dylib`). Chacun dans un `.zip` avec le fichi
 
 `.gitlab-ci.yml` (à la racine) : un brouillon de recette pour le serveur de compilation de libretro
 (git.libretro.com), à discuter avec l'équipe libretro pour que le core soit proposé par le *Online Updater* de
-RetroArch. Le core ne se compile pas avec make comme les autres : chaque job installe le SDK .NET 8 et fait le
+RetroArch. Le core ne se compile pas avec make comme les autres : chaque job installe le SDK .NET 10 et fait le
 `dotnet publish`, sur une machine du système visé (Linux x64 et arm64, Windows x64, macOS universel ; les tags des
 machines arm64, Windows et macOS sont à demander à l'équipe libretro).
 
