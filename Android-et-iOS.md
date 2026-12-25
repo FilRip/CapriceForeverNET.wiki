@@ -4,7 +4,8 @@ téléphone branché ou un émulateur. Android 7 ou plus récent, processeur 64 
 Android du PC).
 
 Le projet vise la version de .NET du SDK installé (`net$(BundledNETCoreAppTargetFrameworkVersion)-android`), et non
-.NET 8 comme le PC, dont la charge android n'est plus prise en charge (erreur NETSDK1202). **Il faut le SDK .NET 11
+.NET 10 comme le PC (la charge android de .NET 8, elle, n'est plus prise en charge : erreur NETSDK1202).
+**Il faut le SDK .NET 11
 ou plus récent** : à partir de .NET 11, le code tourne sur CoreCLR, le moteur du PC, et le Z80 va à pleine vitesse ;
 avec .NET 10 et avant, c'est le moteur Mono, et l'émulation plafonne vers 30 % de la vitesse réelle, même compilée
 d'avance (AOT, LLVM). Les réglages étant lus par réflexion (JSON), le code n'est pas élagué, donc pas précompilé
